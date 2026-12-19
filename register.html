@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register | TechFest 2026</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>TechFest 2026</h1>
+<p>Learn. Build. Share.</p>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="events.html">Events</a>
+<a href="schedule.html">Schedule</a>
+<a href="register.html">Register</a>
+</nav>
+<main>
+<h2>Register</h2>
+<p>Fill in this practice form. It does not send any data anywhere. Please use a made-up name only.</p>
+<form id="regForm">
+<label for="name">Name (fictional)</label>
+<input type="text" id="name" required>
+<label for="event">Event</label>
+<select id="event">
+<option>Web Design Challenge</option>
+<option>Python Quiz</option>
+<option>Digital Safety Talk</option>
+<option>Project Showcase</option>
+</select>
+<button type="submit">Register</button>
+</form>
+<p id="msg"></p>
+<script>
+document.getElementById("regForm").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var name = document.getElementById("name").value;
+  var event = document.getElementById("event").value;
+  document.getElementById("msg").textContent = "Thank you " + name + ". You are registered for " + event + " (practice only).";
+});
+</script>
+</main>
+<footer>TechFest 2026 - fictional site for lab practice.</footer>
+</body>
+</html>
